@@ -8,39 +8,75 @@
     <title>Magalu Stores</title>
 
     <style>
+        #top {
+            background-color: dodgerblue;
+            padding: 10px;
+        }
+
         a {
+            margin: 8px;
+            border: 1px solid white;
+            padding: 6px;
+            background-color: lightskyblue;
+            color: dodgerblue;
+            border-radius: 5px;
+        }
+
+        #banner {
+            background-color: purple;
+        }
+
+        #content {
+            width: 1250px;
+            margin: 10px auto;
+        }
+
+        #footer {
+            background-color: dodgerblue;
+        }
+
+        #footerText {
             color: white;
+        }
+
+        #footerTextName {
+            color: darkslateblue;
         }
     </style>
 </head>
 <body>
-    <div style="background-color: dodgerblue;">
+    <div id="top">
         <img src="./img/logo-magalu.png" width="200" alt="logo magalu">
         <a href="#">Daily deals</a>
         <a href="#">Smartphones</a>
         <a href="#">Household appliances</a>
         <a href="#">TV and Video</a>
         <a href="#">Computing</a>
-        <span style="background-color: white; color: dodgerblue;">Buy by phone: 0800 70 70 70</span>
     </div>
 
-    <div style="background-color: purple;">
-        <img src="./img/banner.png" alt="magalu banner">
+    <div id="banner">
+        <img src="./img/banner.png" alt="banner">
     </div>
 
-    <div>
-        <h1>New items we've selected</h1>
+    <div id="content">
+        <h1>Products</h1>
 
         <img src="./img/product1.jpg" alt="product 1">
         <img src="./img/product2.jpg" alt="product 2">
         <img src="./img/product3.jpg" alt="product 3">
         <img src="./img/product4.jpg" alt="product 4">
         <img src="./img/product5.jpg" alt="product 5">
+
+        <h2>Featured</h2>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, id! Perspiciatis officiis doloribus debitis animi repellendus nulla id minima ipsa, architecto sed, magni, fugiat velit mollitia accusamus iusto porro vel! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad ab asperiores ipsa accusantium vitae! Nihil, enim ipsa. Veniam saepe cupiditate voluptatum architecto sunt aperiam labore, harum velit porro modi commodi! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere odio doloremque dolores ad molestiae inventore illum, velit tempora repellat nam? Facilis minus et suscipit. Provident ullam eaque veritatis veniam officiis.</p>
+        
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio excepturi aliquid quia earum molestias quidem cum ad sapiente fugit! Distinctio doloremque, rem minima libero ipsum explicabo necessitatibus tempore facere asperiores. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint itaque cumque iusto minima, voluptas eos, tempora incidunt dolor perspiciatis culpa aperiam porro perferendis consequuntur maiores unde sapiente expedita cupiditate enim?</p>
     </div>
 
-    <div style="background-color: dodgerblue;">
-        <h3 style="color: white;">
-            <span style="color: darkslateblue;">Magazine Luiza</span> all rights reserved
+    <div id="footer">
+        <h3 id="footerText">
+            <span id="footerTextName">Magazine Luiza</span> all rights reserved
         </h3>
     </div>
 </body>
