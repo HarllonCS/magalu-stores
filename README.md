@@ -1,6 +1,6 @@
 # Magalu Stores
 
-A simple front-end project developed to practice structural/visual layout with `<div>` and `<span>`, as well as applying styles using **internal CSS** (`<style>`) and **inline CSS** (`style="..."`).
+A simple front-end project developed to practice structural/visual layout with `<div>` and `<span>`, and element `id` attributes, as well as applying styles using **internal CSS** (`<style>`) and **inline CSS** (`style="..."`).
 
 The page simulates the layout of an e-commerce showcase/page inspired by **Magazine Luiza**, bringing together visual blocks such as a header, search bar, categories, product cards, and badges or text highlights. The focus is educational: understanding how to group layout blocks and highlight short snippets of text without relying on external CSS files or frameworks.
 
