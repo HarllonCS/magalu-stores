@@ -1,0 +1,35 @@
+body {
+    background-color: skyblue;
+}
+/* all links */
+a {
+    text-decoration: none;
+}
+/* container */
+#container {
+    width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 12px;
+}
+/* HEADER */
+header {
+    background-color: dodgerblue;
+    padding: 20px 10px;
+}
+/* header logo */
+header > img {
+    width: 100px;
+}
+/* header navigation menu */
+header > nav {
+    display: inline;
+}
+header a {
+    padding: 10px;
+    color: white;
+}
+header a:hover {
+    background-color: white;
+    color: dodgerblue;
+}
