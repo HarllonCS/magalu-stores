@@ -1,3 +1,5 @@
+* { margin: 0; padding: 0; }
+
 body {
     background-color: skyblue;
 }
@@ -7,10 +9,12 @@ a {
 }
 /* container */
 #container {
-    width: 900px;
-    margin: 0 auto;
+    position: relative;
+    width: 800px;
+    margin: 15px auto 0 auto;
     background-color: white;
     padding: 12px;
+    overflow: hidden;
 }
 /* HEADER */
 header {
@@ -32,4 +36,16 @@ header a {
 header a:hover {
     background-color: white;
     color: dodgerblue;
+}
+/* Corner ribbon "NEW SITE" */
+#cornerRibbon {
+    position: absolute;
+    transform: rotate(50deg);
+    background-color: #8f00ff;
+    color: white;
+    padding: 10px 60px;
+    text-align: center;
+    top: 18px; right: -55px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
