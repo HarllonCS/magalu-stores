@@ -1,7 +1,7 @@
 * { margin: 0; padding: 0; }
 
 body {
-    background-color: skyblue;
+    background-color: lightskyblue;
 }
 
 /* all links */
@@ -12,7 +12,7 @@ a {
 /* container */
 main {
     position: relative;
-    width: 90vw;
+    width: 80vw;
     margin: 15px auto 0 auto;
     background-color: white;
     padding: 12px;
@@ -21,12 +21,12 @@ main {
 
 /* ========= HEADER ========= */
 header {
-    background-color: dodgerblue;
+    background-color: #0497f3;
     padding: 20px 10px;
 }
 /* header -> logo */
 header > img {
-    width: 6vw;
+    width: 100px;
 }
 /* header -> navigation menu */
 header > nav {
@@ -38,7 +38,7 @@ header a {
 }
 header a:hover {
     background-color: white;
-    color: dodgerblue;
+    color: #0497f3;
 }
 /* Corner ribbon "NEW SITE" */
 #cornerRibbon {
@@ -66,14 +66,21 @@ section p {
 /* ========= CHAT =========*/
 #chat {
     position: fixed;
-    background-color: pink;
-    padding: 28px 20px 40px 10px;
+    background-color: violet;
+    padding: 28px 25px 40px 10px;
     bottom: 0; left: 0;
 }
 #chat textarea {
     display: block;
     margin-top: 15px;
+    padding: 3px;
+}
+#chat textarea:focus {
+    outline: none;
 }
 #chat button {
     margin-top: 5px;
+    font-size: 1em;
+    padding: 2px 8px;
+    cursor: pointer;
 }
