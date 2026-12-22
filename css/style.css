@@ -3,10 +3,12 @@
 body {
     background-color: skyblue;
 }
+
 /* all links */
 a {
     text-decoration: none;
 }
+
 /* container */
 main {
     position: relative;
@@ -16,16 +18,17 @@ main {
     padding: 12px;
     overflow: hidden;
 }
-/* HEADER */
+
+/* ========= HEADER ========= */
 header {
     background-color: dodgerblue;
     padding: 20px 10px;
 }
-/* header logo */
+/* header -> logo */
 header > img {
     width: 100px;
 }
-/* header navigation menu */
+/* header -> navigation menu */
 header > nav {
     display: inline;
 }
@@ -45,17 +48,17 @@ header a:hover {
     color: white;
     padding: 10px 60px;
     text-align: center;
-    top: 18px; right: -55px;
+    top: 22px; right: -58px;
     font-weight: bold;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'Lucida Sans', sans-serif;
 }
-
-article {
+/* container -> text */
+section {
     font-size: 1.2em;
 }
-article > h1 {
-    margin-top: 15px;
+article {
+    margin-top: 25px;
 }
-article > p {
-    margin-top: 5px;
+section p {
+    margin-top: 7px;
 }
