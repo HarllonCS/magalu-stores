@@ -8,7 +8,7 @@ a {
     text-decoration: none;
 }
 /* container */
-section {
+main {
     position: relative;
     width: 800px;
     margin: 15px auto 0 auto;
