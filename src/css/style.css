@@ -1,0 +1,86 @@
+* { margin: 0; padding: 0; }
+
+body {
+    background-color: lightskyblue;
+}
+
+/* all links */
+a {
+    text-decoration: none;
+}
+
+/* container */
+main {
+    position: relative;
+    width: 80vw;
+    margin: 15px auto 0 auto;
+    background-color: white;
+    padding: 12px;
+    overflow: hidden;
+}
+
+/* ========= HEADER ========= */
+header {
+    background-color: #0497f3;
+    padding: 20px 10px;
+}
+/* header -> logo */
+header > img {
+    width: 100px;
+}
+/* header -> navigation menu */
+header > nav {
+    display: inline;
+}
+header a {
+    padding: 10px;
+    color: white;
+}
+header a:hover {
+    background-color: white;
+    color: #0497f3;
+}
+/* Corner ribbon "NEW SITE" */
+#cornerRibbon {
+    position: absolute;
+    transform: rotate(50deg);
+    background-color: #8f00ff;
+    color: white;
+    padding: 10px 60px;
+    text-align: center;
+    top: 22px; right: -58px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', sans-serif;
+}
+/* container -> text */
+section {
+    font-size: 1.2em;
+}
+article {
+    margin-top: 25px;
+}
+section p {
+    margin-top: 7px;
+}
+
+/* ========= CHAT =========*/
+#chat {
+    position: fixed;
+    background-color: violet;
+    padding: 28px 25px 40px 10px;
+    bottom: 0; left: 0;
+}
+#chat textarea {
+    display: block;
+    margin-top: 15px;
+    padding: 3px;
+}
+#chat textarea:focus {
+    outline: none;
+}
+#chat button {
+    margin-top: 5px;
+    font-size: 1em;
+    padding: 2px 8px;
+    cursor: pointer;
+}
